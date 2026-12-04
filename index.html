@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d14">
+  <meta name="description" content="XENORIA - Your Games. One Intelligence.">
+  <title>XENORIA | Gaming Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-icon">X</span>
+      XENORIA
+    </a>
+    <button class="profile-button" aria-label="Open profile">👤</button>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">YOUR GAMING INTELLIGENCE</p>
+      <h1>Welcome to<br><span>XENORIA.</span></h1>
+      <p class="subtitle">
+        Your games. Your questions. One intelligence.
+      </p>
+    </section>
+
+    <section class="assistant-card">
+      <div class="section-heading">
+        <span class="glow-dot"></span>
+        <h2>AI Assistant</h2>
+      </div>
+      <p>What are we playing today?</p>
+
+      <label for="game">Choose your game</label>
+      <select id="game">
+        <option>Roblox</option>
+        <option>Fortnite</option>
+        <option>Minecraft</option>
+        <option>Type Soul</option>
+      </select>
+
+      <label for="question">Ask XENORIA</label>
+      <textarea id="question"
+        placeholder="Ask about builds, strategies, tips..."></textarea>
+
+      <button id="ask-button" class="primary-button">
+        Ask XENORIA →
+      </button>
+
+      <div id="answer" class="answer" hidden></div>
+    </section>
+
+    <section class="games-section">
+      <div class="section-heading">
+        <h2>Your games</h2>
+        <span class="muted">4 available</span>
+      </div>
+
+      <div class="game-grid">
+        <button class="game-card" data-game="Roblox">
+          <span>🎮</span><strong>Roblox</strong>
+        </button>
+        <button class="game-card" data-game="Fortnite">
+          <span>⚡</span><strong>Fortnite</strong>
+        </button>
+        <button class="game-card" data-game="Minecraft">
+          <span>🧱</span><strong>Minecraft</strong>
+        </button>
+        <button class="game-card" data-game="Type Soul">
+          <span>⚔️</span><strong>Type Soul</strong>
+        </button>
+      </div>
+    </section>
+
+    <section class="bottom-message">
+      <p>BUILT FOR GAMERS.</p>
+      <h2>One intelligence.<br>Infinite possibilities.</h2>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a class="active" href="#">⌂<small>Home</small></a>
+    <a href="#assistant">✧<small>Assistant</small></a>
+    <a href="#games">🎮<small>Games</small></a>
+    <a href="#profile">👤<small>Profile</small></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
